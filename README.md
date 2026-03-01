@@ -4,6 +4,8 @@ Official website for the **Information Technology Student Association (ITSA)** a
 
 A modern, responsive, single-page website built with HTML, CSS, and JavaScript to showcase the association, events, team, and contact information.
 
+https://ioititsa.pages.dev
+
 ## ✨ Features
 
 - Responsive navigation with mobile hamburger menu
